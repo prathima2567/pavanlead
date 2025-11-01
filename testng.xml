@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="OrangeHRM Download Suite" parallel="tests" thread-count="1">
+  <listeners>
+    <listener class-name="reporting.ExtentTestNGListener"/>
+  </listeners>
+
+  <test name="Download Sample CSV">
+    <classes>
+      <class name="tests.OrangeHRM_DownloadSampleCSV_Test"/>
+    </classes>
+  </test>
+</suite>
